@@ -6,6 +6,12 @@ When we think it has all the needed functionality, we'll host it on an actual UR
 Right now this is a private repository. I've done this for a number of reasons (mostly database format security when we have to store actual member information), but I'll probably make it a public repository sometime in the future.
 
 ## 💻 How to Contribute
+#### Learning Angular
+....
+
+#### Learning the Codebase
+....
+
 #### Git Commit Template
 We have a Git commit template in the form of [.gitmessage](https://github.com/liamlau/uofg-book-society/blob/master/.gitmessage). If you want to contribute, please follow these steps to get the commit template to show every time you attempt to commit:
 * While in the root of the uofg-book-society folder, open Git Bash (or equivalent console) and type in `git config --global commit.template .gitmessage`
