@@ -2,8 +2,8 @@
 * [Home](https://github.com/liamlau/uofg-book-society/wiki)
 * [Installation](https://github.com/liamlau/uofg-book-society/wiki/Installation-Information)
 
-#### Research
+### Research
 * [(placeholder)]()
 
-#### Documentation
+### Documentation
 * [(placeholder)]()
