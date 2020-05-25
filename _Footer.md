@@ -1,1 +1,1 @@
-Check out the [Angular help doc](https://docs.google.com/document/d/1_MTNbPDgFhhZruIpTwurE8vdxljWB6QM1BPhndEbdMI/edit?usp=sharing), created by the team!
+Check out the [Angular help doc](https://docs.google.com/document/d/1_MTNbPDgFhhZruIpTwurE8vdxljWB6QM1BPhndEbdMI/edit?usp=sharing), created by the team! (currently very unfinished)
