@@ -1,1 +1,11 @@
-Here, you can find out how to install the app.
+We are making this app with Angular, so if you want to develop, or even run the app/website, you need to install a few things:
+- A code editor (we recommend [VS Code](https://code.visualstudio.com/))
+- [npm](https://nodejs.org/en/download/) (Node Package Manager): this is for installing Angular, and other required Node (JS) packages.
+
+Once you have done that, ensure npm works by opening up a command prompt console, and typing in `npm -v`. If installed correctly, a version number should be displayed.
+
+From here, we can use npm to install Angular. In the same console, type in: `npm install -g @angular/cli`.
+
+Once that's done, you'll have installed Angular and its CLI! Now, all you need to do, is clone this repo, open a command prompt inside that folder, type in `npm install` (this is to download all necessary node_modules for the Angular app), and once that's done, type `ng serve`.
+
+If this worked, you should have a message telling you to go to [localhost:4200](localhost:4200), as the Angular command line has spun up a web server to run the web app on. Navigate to that website, and hopefully you should see our in-development web app!
