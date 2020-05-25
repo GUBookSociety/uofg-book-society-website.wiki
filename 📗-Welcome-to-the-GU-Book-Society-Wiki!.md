@@ -1,4 +1,3 @@
-## 📗 Welcome to the GU Book Society Wiki!
 We are creating this website with [Angular](https://angular.io/). Look at the [Installation Wiki Page](https://github.com/liamlau/uofg-book-society/wiki/Installation-Information) for details on how to run this locally on your machine!
 
 When we think it has all the needed functionality, we'll host it on an actual URL.
