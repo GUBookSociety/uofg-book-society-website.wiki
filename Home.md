@@ -23,3 +23,8 @@ This was from [this StackOverflow answer](https://stackoverflow.com/questions/30
 
 ## 📷 Current Snapshot of Main Page
 <img width="1921" alt="25 05 20_gu_book_soc" src="https://user-images.githubusercontent.com/3074923/82771456-0bb32800-9e34-11ea-83a7-1016c57568f4.PNG">
+
+## 🔨 Main Contributors
+- #### Liam Lau
+- #### Luke Gall
+- #### Ross Johnstone
