@@ -1,3 +1,5 @@
+<br>
+
 #### Getting Started
 * [Home](https://github.com/liamlau/uofg-book-society/wiki)
 * [Installation](https://github.com/liamlau/uofg-book-society/wiki/Installation-Information)
@@ -7,3 +9,5 @@
 
 #### Documentation
 * [Software (placeholder)](https://github.com/liamlau/auto-drone/wiki/Software-Used)
+
+<br>
