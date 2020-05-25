@@ -1,6 +1,7 @@
 #### Getting Started
 * [Home](https://github.com/liamlau/uofg-book-society/wiki)
 * [Installation](https://github.com/liamlau/uofg-book-society/wiki/Installation-Information)
+* [Help Document](https://github.com/liamlau/uofg-book-society/wiki/Help-Document)
 
 #### Research
 * [(placeholder)]()
