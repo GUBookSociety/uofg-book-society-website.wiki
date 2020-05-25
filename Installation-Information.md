@@ -1,6 +1,6 @@
 We are making this app with Angular, so if you want to develop, or even run the app/website, you need to install a few things:
 - A code editor (we recommend [VS Code](https://code.visualstudio.com/))
-- [npm](https://nodejs.org/en/download/) (Node Package Manager): this is for installing Angular, and other required Node (JS) packages.
+- [npm](https://nodejs.org/en/download/) (Node Package Manager): this is for installing Angular, and other required Node (JS) packages. **Note: for non Windows/Mac users, you will have to install this another way (will add instructions later)**
 
 Once you have done that, ensure npm works by opening up a command prompt console, and typing in `npm -v`. If installed correctly, a version number should be displayed.
 
