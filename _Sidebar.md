@@ -4,7 +4,7 @@
 * [Help Document](https://github.com/liamlau/uofg-book-society/wiki/Help-Document)
 
 #### Progress
-* [To-Do List]()
+* [To-Do List](https://github.com/liamlau/uofg-book-society/wiki/To-Do-List)
 
 #### Research
 * [(placeholder)]()
