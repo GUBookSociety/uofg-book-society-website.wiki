@@ -7,4 +7,3 @@
 
 #### Documentation
 * [Software (placeholder)](https://github.com/liamlau/auto-drone/wiki/Software-Used)
-<br>
