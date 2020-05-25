@@ -8,4 +8,4 @@ From here, we can use npm to install Angular. In the same console, type in: `npm
 
 Once that's done, you'll have installed Angular and its CLI! Now, all you need to do, is clone this repo, open a command prompt inside that folder, type in `npm install` (this is to download all necessary node_modules for the Angular app), and once that's done, type `ng serve`.
 
-If this worked, you should have a message telling you to go to [localhost:4200](localhost:4200), as the Angular command line has spun up a web server to run the web app on. Navigate to that website, and hopefully you should see our in-development web app!
+If this worked, you should have a message telling you to go to [localhost:4200](http://localhost:4200), as the Angular command line has spun up a web server to run the web app on. Navigate to that website, and hopefully you should see our in-development web app!
