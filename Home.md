@@ -6,4 +6,3 @@ We are creating this website with Angular, look at the [Installation Wiki Page](
 
 ## 📷 Current Snapshot of Main Page
 
-
