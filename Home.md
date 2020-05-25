@@ -4,3 +4,6 @@ We are creating this website with Angular, look at the [Installation Wiki Page](
 ## 💻 How to Contribute
 ....
 
+## 📷 Current Snapshot of Main Page
+
+
