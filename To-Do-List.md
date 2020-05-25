@@ -5,6 +5,7 @@ This page contains all of the things we still need to do.
 - unit and end to end testing
 - gathering requirements (surveys and personal intuition)
 - backend (database)
+- backend functionality
 - authentication (logging in)
 - frontend functionality
 - frontend design
