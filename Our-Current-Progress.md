@@ -2,12 +2,17 @@ We started this website on **25/05/20**. This page documents our journey in the 
 
 <hr>
 
+#### 25/05/20 - Initial Project Creation
+* Created Angular project and uploaded to GitHub
+* Organised GitHub project
+
 #### 26/05/20 - Continuous Integration
 * Research was done on potential GitHub runners
 * Settled on GitHub Actions for CI
 * Created .yaml file for automated builds
 * Figured out how to run Chrome headless to configure a GUI-less runner to build an Angular project
 * Configured .yaml file to execute unit and end to end tests
+* **We can now build and test every push/pull request**
 
 <hr>
 
