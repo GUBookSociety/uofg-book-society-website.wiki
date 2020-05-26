@@ -8,6 +8,7 @@ We started this repository on **25/05/20**. This page documents our journey in t
 
 #### 26/05/20 - Continuous Integration
 * Research was done on potential GitHub runners
+* Attempted CircleCI, however the pricing was too steep
 * Settled on GitHub Actions for CI
 * Created .yaml file for automated builds
 * Figured out how to run Chrome headless to configure a GUI-less runner to build an Angular project
