@@ -13,7 +13,7 @@ We started this repository on **25/05/20**. This page documents our journey in t
 * Created .yaml file for automated builds
 * Figured out how to run Chrome headless to configure a GUI-less runner to build an Angular project
 * Configured .yaml file to execute unit and end to end tests
-* **We can now build and test every push/pull request**
+* **We can now build and test every push/pull request in [actions](https://github.com/GUBookSociety/uofg-book-society-website/actions)**
 
 <hr>
 
