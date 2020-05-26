@@ -3,8 +3,6 @@ We are creating this website with [Angular](https://angular.io/). Look at the [I
 
 When we think it has all the needed functionality, we'll host it on an actual URL.
 
-Right now this is a private repository. I've done this for a number of reasons (mostly database format security when we have to store actual member information), but I'll probably make it a public repository sometime in the future.
-
 ## 💻 How to Contribute
 #### Learning Angular
 ....
