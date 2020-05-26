@@ -1,4 +1,4 @@
-We started this website on 25/05/20. This page documents our journey in the creation of this website.
+We started this website on **25/05/20**. This page documents our journey in the creation of this website.
 
 <hr>
 
