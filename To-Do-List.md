@@ -18,3 +18,8 @@ This page contains all of the things we still need to do.
 - feature branching
 - merge templates
 - actual code reviews when merging
+
+Things to keep in mind:
+- Do we need an Art person?
+  - there's no logo for the club
+  - if someone has experience with web design, that would be good
