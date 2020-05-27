@@ -8,7 +8,7 @@
 * [To-Do List](https://github.com/GUBookSociety/uofg-book-society-website/wiki/To-Do-List)
 
 #### Research
-* [(placeholder)]()
+*[Firebase backend database](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Firebase)
 
 #### Documentation
 * [(placeholder)]()
