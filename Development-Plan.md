@@ -22,8 +22,7 @@ Another decision we will eventually have to make is our UI/CSS framework. The op
 * Bootstrap/ngBootstrap
 * Angular Material Design
 
-
-
+Material looks very Google (it is the framework they use for all of their websites) and integrates very well with Angular. On the other hand, Bootstrap is easier to work with (generally), but when used with Angular, is a bit more fidgety. We should look at the design for both of these and decide which would be better for what we want to do.
 
 <hr>
 
@@ -48,17 +47,22 @@ This way, everyone will know about the other bits of the app, and we'll (_hopefu
 
 <hr>
 
+### Database Integration and Authentication
+Before we do anything, we need to figure out how to integrate our chosen backend database system with our Angular app. On top of that, we need to figure out how to do authentication so users can log in. Once we do this, and test it sufficiently, we can move onto the features of the app.
+
 ### Core Feature Development Phase
-This part is ticking off all of the core features of the app. We shouldn't focus too much on UI here, just making sure the backend integrates with our chosen database properly
+This part is ticking off all of the core features of the app. We shouldn't focus too much on UI here, just pretty much making sure all of the logic works as it should, and it is all tested appropriately.
 
 <hr>
 
 ### UI Design Implementation
+Using either Bootstrap or Angular Material to make the app look presentable.
+
+This won't be easy: there's always tons of things to think about with responsive design, animations, etc. so this may take a while.
 
 <hr>
 
 ### Refinement
+Going through it all and making sure we're happy with everything. Also, bug fixing.
 
 <hr>
-
-### Testing
