@@ -1,6 +1,7 @@
 #### Getting Started
 * [Home](https://github.com/GUBookSociety/uofg-book-society-website/wiki)
 * [Installation](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Installation-Information)
+* [General Guidelines](https://github.com/GUBookSociety/uofg-book-society-website/wiki/General-Guidelines)
 * [Angular Help Document](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Help-Document)
 
 #### Progress
