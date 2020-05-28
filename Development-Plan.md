@@ -31,8 +31,6 @@ Once we have a list of requirements/features for this app, we need to plan out o
 
 So, which services we'll need (get data from Firebase), and which components will inject that service as well as which pages will be in the app. (routing: maybe we could just have a flowchart for this)
 
-<hr>
-
 ### Design Planning
 Once we have a general idea of the pages to be in the app, we should start designing these pages, _roughly_.
 
