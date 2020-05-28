@@ -12,5 +12,4 @@
 * [Backend Database (Firebase)](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Research:-Firebase)
 
 #### Documentation
-* [User Guide]()
 * [Developer Guide]()
