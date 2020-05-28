@@ -1,5 +1,8 @@
 We are writing this at the start of development for this website. Currently, we have initialised the repo and configured CI for build and testing. This page documents our plan, with the steps needed to complete this project.
 
+### Learning
+None of us know Angular, so we need to learn it! On top of that, we're all not very experienced in the creation of web apps, so this phase will consist of research and finding the best tools to make this app.
+
 <hr>
 
 ### Requirements Elicitation
