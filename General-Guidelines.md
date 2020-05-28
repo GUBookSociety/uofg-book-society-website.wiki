@@ -1,0 +1,1 @@
+This page details the guidelines and practices you should follow while developing this app.
