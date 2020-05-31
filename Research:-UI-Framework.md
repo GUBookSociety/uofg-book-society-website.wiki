@@ -13,6 +13,6 @@ Angular Material:
 
 So, I want to **use the native Angular components from Angular Material alongside the layout and utility system from Bootstrap**.
 
-This is an example of the Angular Material components with some Bootstrap layout features.
+This is an example of the Angular Material components with some Bootstrap layout features. (I've changed the theme from the default violet and pink to black and blue)
 <br><br>
 ![image](https://user-images.githubusercontent.com/3074923/83342335-2b3fca00-a2e6-11ea-84a0-eb33db2443ec.png)
