@@ -30,7 +30,9 @@ _Notes_:
 <hr>
 
 #### 4. Angular Discussion
-
+Brief "what is Angular" and why we're using it.
+* Components
+* Services
 
 _Notes_:
 * <!-- put notes here -->
@@ -38,7 +40,9 @@ _Notes_:
 <hr>
 
 #### 5. Collecting Requirements
-
+* How should we do this?
+* Who should we ask?
+* Should we just come up with most of them?
 
 _Notes_:
 * <!-- put notes here -->
@@ -46,7 +50,13 @@ _Notes_:
 <hr>
 
 #### 6. Broad Allocation of Tasks
+What everyone thinks they'd like to do in the project. (broad categories):
+* UI/UX Design + Animations
+* Logic and Functionality
+* Firebase Integration (initial linking and authentication)
+* Testing (unit and end to end testing)
 
+More a "what people wouldn't want to do". I don't want people to stick to the same thing throughout the whole project, I want everyone to have a shot at everything 😄
 
 _Notes_:
 * <!-- put notes here -->
