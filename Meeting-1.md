@@ -64,7 +64,9 @@ _Notes_:
 <hr>
 
 #### 7. Initial Architecture Decisions
+Backend Database: **Firebase**
 
+UI Framework: **Angular Material** for components, **Bootstrap** for layout/utilities
 
 _Notes_:
 * <!-- put notes here -->
