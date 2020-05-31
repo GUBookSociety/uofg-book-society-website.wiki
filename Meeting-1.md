@@ -1,14 +1,70 @@
 ## Agenda
-#### Final Goal (what we're wanting to make)
+#### 1. Final Goal
+What we all think this project will end up like, initially.
 
-#### Timescale
+_Notes_:
+* <!-- put notes here -->
 
-#### Collecting Requirements
+<hr>
 
-#### Broad Allocation of Tasks
+#### 2. Timescale
 
-#### Initial Architecture Decisions
 
-#### Recap of Tasks
+_Notes_:
+* <!-- put notes here -->
 
-#### Next Meeting Date
+<hr>
+
+#### 3. Current Progress
+
+
+_Notes_:
+* <!-- put notes here -->
+
+<hr>
+
+#### 4. Angular Discussion
+
+
+_Notes_:
+* <!-- put notes here -->
+
+<hr>
+
+#### 5. Collecting Requirements
+
+
+_Notes_:
+* <!-- put notes here -->
+
+<hr>
+
+#### 6. Broad Allocation of Tasks
+
+
+_Notes_:
+* <!-- put notes here -->
+
+<hr>
+
+#### 7. Initial Architecture Decisions
+
+
+_Notes_:
+* <!-- put notes here -->
+
+<hr>
+
+#### 8. Recap of Tasks
+
+
+_Notes_:
+* <!-- put notes here -->
+
+<hr>
+
+#### 9. Next Meeting Date
+
+
+_Notes_:
+* <!-- put notes here -->
