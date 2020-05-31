@@ -73,7 +73,15 @@ _Notes_:
 
 <hr>
 
-#### 8. Tasks Before Next Meeting
+#### 8. General Guidelines/Useful Stuff
+Reminders to look at the stuff on the wiki about the rules you should follow for the project (to make sure everything's organised and easy to keep up with). Also, I'll make a section on useful materials for learning.
+
+_Notes_:
+* <!-- put notes here -->
+
+<hr>
+
+#### 9. Tasks Before Next Meeting
 * Figure out how we're getting requirements
 * Get requirements
 * Make sure everyone's on the same page with Angular
@@ -85,7 +93,7 @@ _Notes_:
 
 <hr>
 
-#### 9. Next Meeting Date
+#### 10. Next Meeting Date
 Maybe same time next week? We'll see how we get on.
 
 _Notes_:
