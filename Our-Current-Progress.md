@@ -24,7 +24,7 @@ We started this repository on **25/05/20**. This page documents our journey in t
   * comes with an authentication system, stopping us from needing to create our own
 * So, from this, **we have decided to use Firebase for our backend database system**
 
-#### 31/05/20 - UI Framework Research (Angular Material and Bootstrap)
+#### 30/05/20 - UI Framework Research (Angular Material and Bootstrap)
 * Initially, we thought we would have to use one or the other between Angular Material and Bootstrap
 * Angular Material allows native integration with Angular, while Bootstrap has a phenomenal layout and utility system
 * After experimenting with both options, we realised we could "mix and match"
