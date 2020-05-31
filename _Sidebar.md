@@ -14,3 +14,6 @@
 
 #### Documentation
 * [Developer Guide]()
+
+#### Meetings
+* [Meeting 1](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Meeting-1)
