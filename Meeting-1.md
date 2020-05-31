@@ -1,4 +1,4 @@
-## Agenda
+## 📖 Agenda
 #### 1. Final Goal
 What we initially all think this project will end up like in the end.
 
