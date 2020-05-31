@@ -73,8 +73,12 @@ _Notes_:
 
 <hr>
 
-#### 8. Recap of Tasks
-
+#### 8. Tasks Before Next Meeting
+* Figure out how we're getting requirements
+* Get requirements
+* Make sure everyone's on the same page with Angular
+* I'll make a list of useful resources for learning Angular/Material/Bootstrap Layouts
+* Start programming something yourself using Angular/Material/Bootstrap
 
 _Notes_:
 * <!-- put notes here -->
@@ -82,7 +86,7 @@ _Notes_:
 <hr>
 
 #### 9. Next Meeting Date
-
+Maybe same time next week? We'll see how we get on.
 
 _Notes_:
 * <!-- put notes here -->
