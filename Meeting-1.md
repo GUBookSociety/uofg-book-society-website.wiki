@@ -20,7 +20,7 @@ _Notes_:
 * Set up "Projects" (just a way of organising parts of our project)
 * Templates for merge, issues and commits (commits have semi templates)
 * Wiki
-* CI
+* CI with [GitHub Actions](https://github.com/GUBookSociety/uofg-book-society-website/actions) (every push now goes through build and testing - same as TP)
 * Firebase research (Luke)
 * UI framework research (Liam)
 
