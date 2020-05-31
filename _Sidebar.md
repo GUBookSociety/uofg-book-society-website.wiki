@@ -10,6 +10,7 @@
 
 #### Research
 * [Backend Database (Firebase)](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Research:-Firebase)
+* [UI Framework](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Research:-UI-Framework)
 
 #### Documentation
 * [Developer Guide]()
