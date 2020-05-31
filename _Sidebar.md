@@ -9,8 +9,8 @@
 * [To-Do List](https://github.com/GUBookSociety/uofg-book-society-website/wiki/To-Do-List)
 
 #### Research
-* [Backend Database (Firebase)](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Research:-Firebase)
 * [UI Framework](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Research:-UI-Framework)
+* [Backend Database (Firebase)](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Research:-Firebase)
 
 #### Documentation
 * [Developer Guide]()
