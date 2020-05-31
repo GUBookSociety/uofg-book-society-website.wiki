@@ -1,5 +1,5 @@
 ## 📖 Agenda
-#### 1. Final Goal
+### 1. Final Goal
 What we initially all think this project will end up like in the end.
 
 _Notes_:
@@ -7,15 +7,16 @@ _Notes_:
 
 <hr>
 
-#### 2. Timescale
-How long are we willing to spend on this?
+### 2. Timescale
+* How long are we willing to spend on this?
+* How much work should we be putting into this per week?
 
 _Notes_:
 * <!-- put notes here -->
 
 <hr>
 
-#### 3. Current Progress
+### 3. Current Progress
 * Set up new Angular project
 * Set up "Projects" (just a way of organising parts of our project)
 * Templates for merge, issues and commits (commits have semi templates)
@@ -29,7 +30,7 @@ _Notes_:
 
 <hr>
 
-#### 4. Angular Discussion
+### 4. Angular Discussion
 Brief "what is Angular" and why we're using it.
 * Components
 * Services
@@ -39,7 +40,7 @@ _Notes_:
 
 <hr>
 
-#### 5. Collecting Requirements
+### 5. Collecting Requirements
 * How should we do this?
 * Who should we ask?
 * Should we just come up with most of them?
@@ -49,7 +50,7 @@ _Notes_:
 
 <hr>
 
-#### 6. Broad Allocation of Tasks
+### 6. Broad Allocation of Tasks
 What everyone thinks they'd like to do in the project. (broad categories):
 * UI/UX Design + Animations
 * Logic and Functionality
@@ -63,7 +64,7 @@ _Notes_:
 
 <hr>
 
-#### 7. Initial Architecture Decisions
+### 7. Initial Architecture Decisions
 Backend Database: **Firebase**
 
 UI Framework: **Angular Material** for components, **Bootstrap** for layout/utilities
@@ -73,7 +74,7 @@ _Notes_:
 
 <hr>
 
-#### 8. General Guidelines/Useful Stuff
+### 8. General Guidelines/Useful Stuff
 Reminders to look at the stuff on the wiki about the rules you should follow for the project (to make sure everything's organised and easy to keep up with). Also, I'll make a section on useful materials for learning.
 
 _Notes_:
@@ -81,7 +82,7 @@ _Notes_:
 
 <hr>
 
-#### 9. Tasks Before Next Meeting
+### 9. Tasks Before Next Meeting
 * Figure out how we're getting requirements
 * Get requirements
 * Make sure everyone's on the same page with Angular
@@ -93,7 +94,7 @@ _Notes_:
 
 <hr>
 
-#### 10. Next Meeting Date
+### 10. Next Meeting Date
 Maybe same time next week? We'll see how we get on.
 
 _Notes_:
