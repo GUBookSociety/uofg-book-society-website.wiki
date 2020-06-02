@@ -47,6 +47,7 @@ _Notes_:
 
 _Notes_:
 * <!-- put notes here -->
+* Good list of features after Angular learning
 
 <hr>
 
@@ -71,6 +72,11 @@ UI Framework: **Angular Material** for components, **Bootstrap** for layout/util
 
 _Notes_:
 * <!-- put notes here -->
+* Books
+* Reviews
+* Password
+* Email address
+* Name
 
 <hr>
 
