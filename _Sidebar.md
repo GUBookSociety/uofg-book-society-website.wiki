@@ -11,6 +11,7 @@
 #### Research
 * [UI Framework](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Research:-UI-Framework)
 * [Backend Database (Firebase)](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Research:-Firebase)
+* [Form implementation](https://github.com/GUBookSociety/uofg-book-society-website/wiki/Research:-Form-Implem)
 
 #### Documentation
 * [Developer Guide]()
