@@ -20,7 +20,9 @@ We have a Git commit template in the form of [.gitmessage](https://github.com/li
 This was from [this StackOverflow answer](https://stackoverflow.com/questions/30024353/how-to-use-visual-studio-code-as-default-editor-for-git).
 
 ## 📷 Current Snapshot of Main Page
-<img width="1921" alt="25 05 20_gu_book_soc" src="https://user-images.githubusercontent.com/3074923/82771456-0bb32800-9e34-11ea-83a7-1016c57568f4.PNG">
+<img width="1921" alt="25 05 20_gu_book_soc" src="https://user-images.githubusercontent.com/3074923/85188775-16c96e80-b2a1-11ea-9b70-0ead33fa4323.png">
+
+
 
 ## 🔨 Main Contributors
 - #### Liam Lau
