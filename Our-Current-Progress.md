@@ -30,3 +30,24 @@ We started this repository on **25/05/20**. This page documents our journey in t
 * After experimenting with both options, we realised we could "mix and match"
 * From this, we are now using **both Angular Material and Bootstrap** in this project
 * **Angular Material for components, and Bootstrap for layout/other utilities**
+
+#### 10/06/20 - Initial Firebase Integration
+* Luke has linked the project to Firebase
+* Data can be read and displayed from the database
+* Data can be deleted from the database through the app
+* A form was created to also input data into the database
+
+#### 11/06/20 - Form Page UI Overhaul
+* Luke improved the UI of the current form page
+* A wiki page was also written detailing how integration with Firebase was done
+
+#### 19/06/20 - Firebase Authentication + Sign In/Sign Up UI Improvements
+* Liam implemented user authentication into the app
+* You can now sign in via the sign in page
+* You can now make a new account via the sign up page
+  * This creates a new entry in the database for that user
+  * This also creates a Authentication Account that stores the password (hashed) on Firebase
+* You can **block** users from accessing accounts if they aren't signed in
+* You can easily get the data of the currently signed in user
+  * This is done via local storage to workaround pulling from the database on every refresh
+* The UI of the sign in and sign up pages were made and improved on
